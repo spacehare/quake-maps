@@ -1,13 +1,40 @@
-map by rabbit [they/it]
 
 
+a map inspired by a very lovely game called Big Walk. i love my internet friends!
 
-started on 2026-12-05 
+=====
 
-textures by Makkon
-music by Byte
-art of Whitt by Ryukocha
+CREDITS
 
+map by
+	rabbit - [they/it]
+	started on 2026-12-05 
+	made in TrenchBroom 2025.3
 
+textures by
+	Makkon - [he/they]
+	https://www.slipseer.com/index.php?resources/makkon-textures.28/
 
-don't worry, be furry
+music by 
+	CrakerByte - [they/them]
+	https://soundcloud.com/crakerbyte
+	(music custom made for this map!)
+
+portrait of Whitt by
+	Ryukocha - [he/him]
+	https://ryukocha.tumblr.com/
+	https://ryukocha.itch.io/
+	(pixel art custom made for this map!)
+
+=====
+
+rest in peace
+
+Whitt
+	AKA monsterwhitt
+	AKA whittmonster
+she/her
+1994 - 2017
+
+i still miss you, my friend.
+
