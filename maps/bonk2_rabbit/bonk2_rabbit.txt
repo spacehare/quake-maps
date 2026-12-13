@@ -11,6 +11,10 @@ map by
 	started on 2026-12-05 
 	made in TrenchBroom 2025.3
 
+big walk mural by
+	rabbit
+	drawn in Krita
+
 textures by
 	Makkon - [he/they]
 	https://www.slipseer.com/index.php?resources/makkon-textures.28/
@@ -24,6 +28,13 @@ clock ticking sound by
 	ImmortalChickens - [he/him]
 	https://bsky.app/profile/vagrantbungler.bsky.social
 
+key model by
+	Kebby - [?/?]
+	https...
+	(custom made for this map!)
+
+
+	
 portrait of Whitt by
 	Ryukocha - [he/him]
 	https://ryukocha.tumblr.com/
