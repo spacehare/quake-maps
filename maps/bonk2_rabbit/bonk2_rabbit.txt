@@ -2,6 +2,11 @@
 
 a map inspired by a very lovely game called Big Walk. i love my internet friends!
 
+====
+
+i took a LOT of reference screenshots in Big Walk.
+i used r2modman and these mods: ModSettingsMenu, DayNightSettings, NoClip, BigWalkPhotoMode.
+
 =====
 
 CREDITS
@@ -11,8 +16,8 @@ map by
 	started on 2026-12-05 
 	made in TrenchBroom 2025.3
 
-big walk mural by
-	rabbit
+Big Walk mural by
+	rabbit - [they/it]
 	drawn in Krita
 
 textures by
@@ -29,11 +34,10 @@ clock ticking sound by
 	https://bsky.app/profile/vagrantbungler.bsky.social
 
 key model by
-	Kebby - [?/?]
-	https...
+	Kebby - [he/him]
+	https://bsky.app/profile/kebbyquake.bsky.social
+	https://www.youtube.com/@kebby_quake
 	(custom made for this map!)
-
-
 	
 portrait of Whitt by
 	Ryukocha - [he/him]
