@@ -1,49 +1,53 @@
-
-
-a map inspired by a very lovely game called Big Walk. i love my internet friends!
-
-====
-
-i took a LOT of reference screenshots in Big Walk.
-i used r2modman and these mods: ModSettingsMenu, DayNightSettings, NoClip, BigWalkPhotoMode.
-
 =====
 
-CREDITS
+a map inspired by a very lovely game called Big Walk. i love my internet friends
 
-map by
+
+RANDOM NOTES
+
+	i took a LOT of reference screenshots in Big Walk.
+	i used r2modman and these mods: ModSettingsMenu, DayNightSettings, NoClip, BigWalkPhotoMode.
+
+
+CREDITS FOR STUFF CUSTOM MADE FOR THIS MAP
+
 	rabbit - [they/it]
-	started on 2026-12-05 
-	made in TrenchBroom 2025.3
+		map
+			started on 2026-12-05 
+			made in TrenchBroom 2025.3
+		Big Walk mural
+			drawn in Krita
 
-Big Walk mural by
-	rabbit - [they/it]
-	drawn in Krita
-
-textures by
-	Makkon - [he/they]
-	https://www.slipseer.com/index.php?resources/makkon-textures.28/
-
-music by 
 	CrakerByte - [they/them]
-	https://soundcloud.com/crakerbyte
-	(music custom made for this map!)
+		music 
+		https://soundcloud.com/crakerbyte
 
-clock ticking sound by
 	ImmortalChickens - [he/him]
-	https://bsky.app/profile/vagrantbungler.bsky.social
+		clock ticking sound and globe sound 
+		https://bsky.app/profile/vagrantbungler.bsky.social
 
-key model by
 	Kebby - [he/him]
-	https://bsky.app/profile/kebbyquake.bsky.social
-	https://www.youtube.com/@kebby_quake
-	(custom made for this map!)
-	
-portrait of Whitt by
+		key model 
+		https://bsky.app/profile/kebbyquake.bsky.social
+		https://www.youtube.com/@kebby_quake
+		
 	Ryukocha - [he/him]
-	https://ryukocha.tumblr.com/
-	https://ryukocha.itch.io/
-	(pixel art custom made for this map!)
+		portrait of Whitt 
+		https://ryukocha.tumblr.com/
+		https://ryukocha.itch.io/
+
+
+CREDITS FOR NON-CUSTOM STUFF
+
+	textures by Makkon - [he/they]
+		https://www.slipseer.com/index.php?resources/makkon-textures.28/
+
+	sky by bumbadida
+		https://bumbadida.itch.io/skybox-textures-sdr
+		https://www.slipseer.com/index.php?resources/tga-conversion-of-bumbadidas-skyboxes.481/
+
+	
+
 
 =====
 
@@ -55,5 +59,7 @@ Whitt
 she/her
 1994 - 2017
 
-i still miss you, my friend.
+i still miss you, my friend. 
+
+=====
 
