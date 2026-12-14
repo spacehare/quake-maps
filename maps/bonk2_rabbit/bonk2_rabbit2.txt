@@ -4,18 +4,21 @@
 
 =====
 
-CREDITS
+CREDITS FOR STUFF CUSTOM MADE FOR THIS MAP
 
-map 
-	rabbit - [they/it]
-		graybox, gameplay design
-	clenow
-		art pass, texturing, lighting
-	started on 2026-12-08
+	map 
+		rabbit - [they/it]
+			graybox, gameplay design
+		clenow - [they/them]
+			entire art pass, texturing, lighting
+		started on 2026-12-08
 
-textures and cage brushwork 
-	Makkon - [he/they]
-	https://www.slipseer.com/index.php?resources/makkon-textures.28/
+
+CREDITS FOR NON-CUSTOM STUFF
+
+	textures and cage brushwork 
+		Makkon - [he/they]
+		https://www.slipseer.com/index.php?resources/makkon-textures.28/
 
 =====
 
