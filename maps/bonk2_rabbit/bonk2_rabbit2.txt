@@ -16,7 +16,7 @@ CREDITS FOR STUFF CUSTOM MADE FOR THIS MAP
 
 CREDITS FOR NON-CUSTOM STUFF
 
-	textures and cage brushwork 
+	textures
 		Makkon - [he/they]
 		https://www.slipseer.com/index.php?resources/makkon-textures.28/
 
