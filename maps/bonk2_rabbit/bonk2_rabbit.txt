@@ -15,7 +15,7 @@ CREDITS FOR STUFF CUSTOM MADE FOR THIS MAP
 		map
 			started on 2026-12-05 
 			made in TrenchBroom 2025.3
-		Big Walk mural
+		Big Walk mural, some makkon texture edits
 			drawn in Krita
 
 	CrakerByte - [they/them]
