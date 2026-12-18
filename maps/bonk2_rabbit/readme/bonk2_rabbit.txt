@@ -14,10 +14,13 @@ CREDITS FOR STUFF CUSTOM MADE FOR THIS MAP
 	rabbit - [they/it]
 		map
 			started on 2026-12-05 
-			made in TrenchBroom 2025.3
+			made in TrenchBroom 2025.3, https://trenchbroom.github.io/
 			also using MESS, https://pwitvoet.github.io/mess/
-		Big Walk mural, some makkon texture edits
-			drawn in Krita
+			compiled with ericwtools alpha11, https://github.com/ericwa/ericw-tools/releases/tag/2.0.0-alpha11
+		Big Walk mural, peg symbols, some makkon texture edits
+			drawn in Krita, https://krita.org/ with an XP-Pen Star 03 drawing tablet
+			packed with qpakman, https://github.com/LibreQuake/qpakman/releases
+			font in memorial plaque is Allo Variable, https://allo.joshpuckett.me/
 
 	CrakerByte - [they/them]
 		music 
@@ -33,7 +36,7 @@ CREDITS FOR STUFF CUSTOM MADE FOR THIS MAP
 		https://www.youtube.com/@kebby_quake
 		
 	Ryukocha - [he/him]
-		portrait of Whitt 
+		pixel art portrait of Whitt's fursona
 		https://ryukocha.tumblr.com/
 		https://ryukocha.itch.io/
 
@@ -46,6 +49,7 @@ CREDITS FOR NON-CUSTOM STUFF
 	sky by bumbadida
 		https://bumbadida.itch.io/skybox-textures-sdr
 		https://www.slipseer.com/index.php?resources/tga-conversion-of-bumbadidas-skyboxes.481/
+		compressed with ImageMagick ("-compress rle -alpha off")
 
 	
 
