@@ -16,9 +16,9 @@
 "sounds" "255"
 "sky" "bonk2_rabbit/20250711_134738_0741_"
 "_sunlight2" "200"
-"_sunlight2_color" "228 234 239"
+"_sunlight2_color" "239 234 222"
 "_bounce" "1"
-"_minlight_color" "233 248 255"
+"_minlight_color" "241 227 200"
 "_wateralpha" "0.8"
 // brush 0
 {
@@ -5413,6 +5413,7 @@
 "origin" "2872 -24 -1768"
 "_falloff" "64"
 "light" "200"
+"_color" "255 248 230"
 "_tb_group" "261199"
 }
 // entity 155
@@ -5916,6 +5917,7 @@
 "delay" "5"
 "wait" ".6"
 "_deviance" "16"
+"_color" "255 248 230"
 "_tb_group" "269650"
 }
 // entity 168
@@ -5926,6 +5928,7 @@
 "wait" "2.25"
 "light" "67"
 "_deviance" "16"
+"_color" "255 248 230"
 "_tb_group" "269650"
 }
 // entity 169
@@ -6419,6 +6422,7 @@
 "delay" "5"
 "wait" ".6"
 "_deviance" "16"
+"_color" "255 248 230"
 "_tb_group" "269648"
 }
 // entity 181
@@ -6429,6 +6433,7 @@
 "wait" "2.25"
 "light" "67"
 "_deviance" "16"
+"_color" "255 248 230"
 "_tb_group" "269648"
 }
 // entity 182
@@ -6917,21 +6922,23 @@
 // entity 193
 {
 "classname" "light"
-"origin" "3013.17 -58.83 -3032"
+"origin" "3013.17 -58.8298 -3032"
 "light" "300"
 "delay" "5"
 "wait" ".6"
 "_deviance" "16"
+"_color" "255 248 230"
 "_tb_group" "269654"
 }
 // entity 194
 {
 "classname" "light"
-"origin" "3018.83 -53.17 -3032"
+"origin" "3018.83 -53.1702 -3032"
 "delay" "2"
 "wait" "2.25"
 "light" "67"
 "_deviance" "16"
+"_color" "255 248 230"
 "_tb_group" "269654"
 }
 // entity 195
@@ -7425,6 +7432,7 @@
 "delay" "5"
 "wait" ".6"
 "_deviance" "16"
+"_color" "255 248 230"
 "_tb_group" "269649"
 }
 // entity 207
@@ -7435,6 +7443,7 @@
 "wait" "2.25"
 "light" "67"
 "_deviance" "16"
+"_color" "255 248 230"
 "_tb_group" "269649"
 }
 // entity 208
@@ -7923,21 +7932,23 @@
 // entity 219
 {
 "classname" "light"
-"origin" "3013.17 -58.83 -2200"
+"origin" "3013.17 -58.8298 -2200"
 "light" "300"
 "delay" "5"
 "wait" ".6"
 "_deviance" "16"
+"_color" "255 248 230"
 "_tb_group" "269653"
 }
 // entity 220
 {
 "classname" "light"
-"origin" "3018.83 -53.17 -2200"
+"origin" "3018.83 -53.1702 -2200"
 "delay" "2"
 "wait" "2.25"
 "light" "67"
 "_deviance" "16"
+"_color" "255 248 230"
 "_tb_group" "269653"
 }
 // entity 221
@@ -8431,6 +8442,7 @@
 "delay" "5"
 "wait" ".6"
 "_deviance" "16"
+"_color" "255 248 230"
 "_tb_group" "269651"
 }
 // entity 233
@@ -8441,6 +8453,7 @@
 "wait" "2.25"
 "light" "67"
 "_deviance" "16"
+"_color" "255 248 230"
 "_tb_group" "269651"
 }
 // entity 234
@@ -8934,6 +8947,7 @@
 "delay" "5"
 "wait" ".6"
 "_deviance" "16"
+"_color" "255 248 230"
 "_tb_group" "269647"
 }
 // entity 246
@@ -8944,6 +8958,7 @@
 "wait" "2.25"
 "light" "67"
 "_deviance" "16"
+"_color" "255 248 230"
 "_tb_group" "269647"
 }
 // entity 247
@@ -9437,6 +9452,7 @@
 "delay" "5"
 "wait" ".6"
 "_deviance" "16"
+"_color" "255 248 230"
 "_tb_group" "269646"
 }
 // entity 259
@@ -9447,6 +9463,7 @@
 "wait" "2.25"
 "light" "67"
 "_deviance" "16"
+"_color" "255 248 230"
 "_tb_group" "269646"
 }
 // entity 260
@@ -9940,6 +9957,7 @@
 "delay" "5"
 "wait" ".6"
 "_deviance" "16"
+"_color" "255 248 230"
 "_tb_group" "269645"
 }
 // entity 272
@@ -9950,6 +9968,7 @@
 "wait" "2.25"
 "light" "67"
 "_deviance" "16"
+"_color" "255 248 230"
 "_tb_group" "269645"
 }
 // entity 273
@@ -38008,21 +38027,23 @@
 // entity 744
 {
 "classname" "light"
-"origin" "539.999 2560 -520"
+"origin" "540 2560 -520"
 "light" "300"
 "delay" "5"
 "wait" ".6"
 "_deviance" "16"
+"_color" "255 248 230"
 "_tb_group" "269464"
 }
 // entity 745
 {
 "classname" "light"
-"origin" "548.001 2560 -520"
+"origin" "548 2560 -520"
 "delay" "2"
 "wait" "2.25"
 "light" "67"
 "_deviance" "16"
+"_color" "255 248 230"
 "_tb_group" "269464"
 }
 // entity 746
@@ -38493,16 +38514,18 @@
 "delay" "5"
 "wait" ".6"
 "_deviance" "16"
+"_color" "255 248 230"
 "_tb_group" "269465"
 }
 // entity 757
 {
 "classname" "light"
-"origin" "795.999 2560 -520"
+"origin" "796 2560 -520"
 "delay" "2"
 "wait" "2.25"
 "light" "67"
 "_deviance" "16"
+"_color" "255 248 230"
 "_tb_group" "269465"
 }
 // entity 758
@@ -38996,6 +39019,7 @@
 "delay" "5"
 "wait" ".6"
 "_deviance" "16"
+"_color" "255 248 230"
 "_tb_group" "269501"
 }
 // entity 770
@@ -39006,6 +39030,7 @@
 "wait" "2.25"
 "light" "67"
 "_deviance" "16"
+"_color" "255 248 230"
 "_tb_group" "269501"
 }
 // entity 771
@@ -39499,6 +39524,7 @@
 "delay" "5"
 "wait" ".6"
 "_deviance" "16"
+"_color" "255 248 230"
 "_tb_group" "269502"
 }
 // entity 783
@@ -39509,6 +39535,7 @@
 "wait" "2.25"
 "light" "67"
 "_deviance" "16"
+"_color" "255 248 230"
 "_tb_group" "269502"
 }
 // entity 784
@@ -39979,6 +40006,7 @@
 "delay" "5"
 "wait" ".6"
 "_deviance" "16"
+"_color" "255 248 230"
 "_tb_group" "269468"
 }
 // entity 795
@@ -39989,6 +40017,7 @@
 "wait" "2.25"
 "light" "67"
 "_deviance" "16"
+"_color" "255 248 230"
 "_tb_group" "269468"
 }
 // entity 796
@@ -40459,6 +40488,7 @@
 "delay" "5"
 "wait" ".6"
 "_deviance" "16"
+"_color" "255 248 230"
 "_tb_group" "269467"
 }
 // entity 807
@@ -40469,6 +40499,7 @@
 "wait" "2.25"
 "light" "67"
 "_deviance" "16"
+"_color" "255 248 230"
 "_tb_group" "269467"
 }
 // entity 808
@@ -40957,21 +40988,23 @@
 // entity 819
 {
 "classname" "light"
-"origin" "-651.999 2560 -503.999"
+"origin" "-652 2560 -504"
 "light" "300"
 "delay" "5"
 "wait" ".6"
 "_deviance" "16"
+"_color" "255 248 230"
 "_tb_group" "269504"
 }
 // entity 820
 {
 "classname" "light"
-"origin" "-660.001 2560 -504.001"
+"origin" "-660 2560 -504"
 "delay" "2"
 "wait" "2.25"
 "light" "67"
 "_deviance" "16"
+"_color" "255 248 230"
 "_tb_group" "269504"
 }
 // entity 821
@@ -41465,6 +41498,7 @@
 "delay" "5"
 "wait" ".6"
 "_deviance" "16"
+"_color" "255 248 230"
 "_tb_group" "269500"
 }
 // entity 833
@@ -41475,6 +41509,7 @@
 "wait" "2.25"
 "light" "67"
 "_deviance" "16"
+"_color" "255 248 230"
 "_tb_group" "269500"
 }
 // entity 834
@@ -44198,11 +44233,12 @@
 // entity 887
 {
 "classname" "light"
-"origin" "164.001 -2816 -896.001"
+"origin" "164 -2816 -896"
 "light" "300"
 "delay" "5"
 "wait" ".6"
 "_deviance" "16"
+"_color" "255 248 230"
 "_tb_group" "269498"
 }
 // entity 888
@@ -44213,6 +44249,7 @@
 "wait" "2.25"
 "light" "67"
 "_deviance" "16"
+"_color" "255 248 230"
 "_tb_group" "269498"
 }
 // entity 889
@@ -45044,11 +45081,12 @@
 // entity 906
 {
 "classname" "light"
-"origin" "859.999 -2816 -896.001"
+"origin" "860 -2816 -896"
 "light" "300"
 "delay" "5"
 "wait" ".6"
 "_deviance" "16"
+"_color" "255 248 230"
 "_tb_group" "269503"
 }
 // entity 907
@@ -45059,6 +45097,7 @@
 "wait" "2.25"
 "light" "67"
 "_deviance" "16"
+"_color" "255 248 230"
 "_tb_group" "269503"
 }
 // entity 908
@@ -47095,7 +47134,7 @@
 "origin" "24 -1096 -952"
 "mangle" "110 -50 0"
 "light" "250"
-"_color" "200 231 222"
+"_color" "197 219 231"
 "_deviance" "12"
 "_comment" "https://ericw-tools.readthedocs.io/en/latest/light.html#sun-light"
 "_sun" "1"
@@ -49233,6 +49272,7 @@
 "delay" "5"
 "wait" ".6"
 "_deviance" "16"
+"_color" "255 248 230"
 "_tb_group" "269657"
 }
 // entity 992
@@ -49243,6 +49283,7 @@
 "wait" "2.25"
 "light" "67"
 "_deviance" "16"
+"_color" "255 248 230"
 "_tb_group" "269657"
 }
 // entity 993
@@ -55853,7 +55894,7 @@
 "_deviance" "64"
 "light" "100"
 "wait" ".8"
-"_color" "255 251 240"
+"_color" "255 248 230"
 "_tb_group" "270350"
 }
 // entity 1125
@@ -58306,7 +58347,7 @@
 "wait" ".4"
 "_deviance" "32"
 "light" "150"
-"_color" "228 234 239"
+"_color" "255 248 230"
 }
 // entity 1167
 {
@@ -74633,6 +74674,7 @@
 "delay" "5"
 "wait" ".6"
 "_deviance" "16"
+"_color" "255 248 230"
 "_tb_group" "269469"
 }
 // entity 1766
@@ -74643,6 +74685,7 @@
 "wait" "2.25"
 "light" "67"
 "_deviance" "16"
+"_color" "255 248 230"
 "_tb_group" "269469"
 }
 // entity 1767
@@ -75244,16 +75287,18 @@
 "delay" "5"
 "wait" ".6"
 "_deviance" "16"
+"_color" "255 248 230"
 "_tb_group" "269499"
 }
 // entity 1789
 {
 "classname" "light"
-"origin" "352.001 4636 -224"
+"origin" "352 4636 -224"
 "delay" "2"
 "wait" "2.25"
 "light" "67"
 "_deviance" "16"
+"_color" "255 248 230"
 "_tb_group" "269499"
 }
 // entity 1790
@@ -75747,16 +75792,18 @@
 "delay" "5"
 "wait" ".6"
 "_deviance" "16"
+"_color" "255 248 230"
 "_tb_group" "269428"
 }
 // entity 1802
 {
 "classname" "light"
-"origin" "480.001 4636 -224"
+"origin" "480 4636 -224"
 "delay" "2"
 "wait" "2.25"
 "light" "67"
 "_deviance" "16"
+"_color" "255 248 230"
 "_tb_group" "269428"
 }
 // entity 1803
@@ -76227,16 +76274,18 @@
 "delay" "5"
 "wait" ".6"
 "_deviance" "16"
+"_color" "255 248 230"
 "_tb_group" "269427"
 }
 // entity 1814
 {
 "classname" "light"
-"origin" "608.001 4636 -224"
+"origin" "608 4636 -224"
 "delay" "2"
 "wait" "2.25"
 "light" "67"
 "_deviance" "16"
+"_color" "255 248 230"
 "_tb_group" "269427"
 }
 // entity 1815
@@ -76707,16 +76756,18 @@
 "delay" "5"
 "wait" ".6"
 "_deviance" "16"
+"_color" "255 248 230"
 "_tb_group" "269466"
 }
 // entity 1826
 {
 "classname" "light"
-"origin" "736.001 4636 -224"
+"origin" "736 4636 -224"
 "delay" "2"
 "wait" "2.25"
 "light" "67"
 "_deviance" "16"
+"_color" "255 248 230"
 "_tb_group" "269466"
 }
 // entity 1827
@@ -76855,21 +76906,23 @@
 // entity 1840
 {
 "classname" "light"
-"origin" "744.001 4964 -0.00113137"
+"origin" "744 4964 0"
 "light" "300"
 "delay" "5"
 "wait" ".6"
 "_deviance" "16"
+"_color" "255 248 230"
 "_tb_group" "269420"
 }
 // entity 1841
 {
 "classname" "light"
-"origin" "735.999 4964 0.00113137"
+"origin" "735.999 4964 0.001"
 "delay" "2"
 "wait" "2.25"
 "light" "67"
 "_deviance" "16"
+"_color" "255 248 230"
 "_tb_group" "269420"
 }
 // entity 1842
@@ -76885,21 +76938,23 @@
 // entity 1843
 {
 "classname" "light"
-"origin" "744.001 4984 -0.00113137"
+"origin" "744 4984 0"
 "light" "300"
 "delay" "5"
 "wait" ".6"
 "_deviance" "16"
+"_color" "255 248 230"
 "_tb_group" "269418"
 }
 // entity 1844
 {
 "classname" "light"
-"origin" "735.999 4984 0.00113137"
+"origin" "735.999 4984 0.001"
 "delay" "2"
 "wait" "2.25"
 "light" "67"
 "_deviance" "16"
+"_color" "255 248 230"
 "_tb_group" "269418"
 }
 // entity 1845
@@ -77393,6 +77448,7 @@
 "delay" "5"
 "wait" ".6"
 "_deviance" "16"
+"_color" "255 248 230"
 "_tb_group" "269652"
 }
 // entity 1857
@@ -77403,6 +77459,7 @@
 "wait" "2.25"
 "light" "67"
 "_deviance" "16"
+"_color" "255 248 230"
 "_tb_group" "269652"
 }
 // entity 1858
