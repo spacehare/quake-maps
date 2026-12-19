@@ -20,7 +20,6 @@ CREDITS FOR STUFF CUSTOM MADE FOR THIS MAP
 		Big Walk mural, peg symbols, some makkon texture edits
 			drawn in Krita, https://krita.org/ with an XP-Pen Star 03 drawing tablet
 			packed with qpakman, https://github.com/LibreQuake/qpakman/releases
-			font in memorial plaque is Allo Variable, https://allo.joshpuckett.me/
 
 	CrakerByte - [they/them]
 		music 
@@ -36,7 +35,7 @@ CREDITS FOR STUFF CUSTOM MADE FOR THIS MAP
 		https://www.youtube.com/@kebby_quake
 		
 	Ryukocha - [he/him]
-		pixel art portrait of Whitt's fursona
+		pixel art portrait of Whitt's fursona, drawn in Procreate
 		https://ryukocha.tumblr.com/
 		https://ryukocha.itch.io/
 
@@ -51,9 +50,10 @@ CREDITS FOR NON-CUSTOM STUFF
 		https://www.slipseer.com/index.php?resources/tga-conversion-of-bumbadidas-skyboxes.481/
 		compressed with ImageMagick ("-compress rle -alpha off")
 
+	font used in memorial plaque
+		https://unfilledflag.itch.io/nice-nightie
+		https://unfilledflag.itch.io/nicer-nightie
 	
-
-
 =====
 
 rest in peace
