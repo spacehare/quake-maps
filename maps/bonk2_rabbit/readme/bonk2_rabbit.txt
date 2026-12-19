@@ -53,6 +53,10 @@ CREDITS FOR NON-CUSTOM STUFF
 	font used in memorial plaque
 		https://unfilledflag.itch.io/nice-nightie
 		https://unfilledflag.itch.io/nicer-nightie
+
+	dev textures
+		https://www.slipseer.com/index.php?resources/tool-textures.258/
+		https://www.slipseer.com/index.php?resources/prototype-wad.263/
 	
 =====
 
